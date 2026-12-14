@@ -1,0 +1,98 @@
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #222222;
+  --primary: #1a56db;
+  --border: #dddddd;
+}
+
+body.dark-mode {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #f1f1f1;
+  --primary: #60a5fa;
+  --border: #333333;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background-color: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+nav a.active, nav a:hover, nav button:hover {
+  background: #fff;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.3rem;
+  color: var(--primary);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+}
+
+.biodata-table th {
+  width: 35%;
+}
+
+.project-card {
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
